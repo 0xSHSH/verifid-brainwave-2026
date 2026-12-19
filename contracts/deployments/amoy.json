@@ -1,0 +1,8 @@
+{
+  "network": "amoy",
+  "contractAddress": "REPLACE_AFTER_DEPLOY",
+  "deployer": "YOUR_WALLET_ADDRESS",
+  "deployedAt": "2026-XX-XXTXX:XX:XXZ",
+  "transactionHash": "0x...",
+  "_note": "Run: cd contracts && npm run deploy:amoy to populate this file. Polygon Mumbai was fully shut down in April 2024 — Amoy is the official Polygon PoS testnet."
+}
