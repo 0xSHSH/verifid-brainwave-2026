@@ -110,7 +110,7 @@ export default function Dashboard() {
         <div className="grid grid-cols-3 gap-4 mb-8">
           {[
             { label: "Total Credentials", value: credentials.length, color: "text-brand-400" },
-            { label: "Anchored On-Chain", value: mintedCount, color: "text-emerald-400" },
+            { label: demoMode ? "Simulated Mints" : "Anchored On-Chain", value: mintedCount, color: "text-emerald-400" },
             { label: "Awaiting Mint", value: draftCount, color: "text-amber-400" },
           ].map((s) => (
             <div key={s.label} className="card text-center">
